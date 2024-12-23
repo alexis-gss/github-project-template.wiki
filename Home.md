@@ -1,0 +1,1 @@
+You can find all the documentation of this project on this link : [Github Project Template documentation](https://docs-project-template.alexis-gousseau.com/).

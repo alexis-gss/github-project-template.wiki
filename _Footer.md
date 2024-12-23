@@ -1,0 +1,1 @@
+[Github Project Template](https://github.com/alexis-gss/github-project-template/) was written by [Alexis Gousseau](https://github.com/alexis-gss), copyright (c) 2024 and beyond Alexis Gousseau.
